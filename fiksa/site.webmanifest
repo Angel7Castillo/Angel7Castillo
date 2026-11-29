@@ -1,0 +1,21 @@
+{
+  "name": "Fiksa: Orden de Servicio Técnico y Presupuestos PDF",
+  "short_name": "Fiksa",
+  "description": "Gestión integral de órdenes de servicio técnico: recepción de equipos, fotos, doble firma digital táctil, presupuestos y garantía en PDF. 100% Offline-First por Tech Service Apps.",
+  "start_url": "/fiksa/",
+  "display": "standalone",
+  "background_color": "#070B14",
+  "theme_color": "#1D4ED8",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
