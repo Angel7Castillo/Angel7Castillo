@@ -3,75 +3,302 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kosto — Costos de Materia Prima, Recetas y Ganancia en PDF | Tech Service Apps</title>
+    <title>Kosto — Calculadora de Costos, Recetas, Escandallo y Stock en PDF | Tech Service Apps</title>
     <meta
       name="description"
-      content="Kosto (com.techservice.kosto): calculadora 100% offline de costos de materia prima, conversión automática de unidades, producción máxima según stock y listas de precios en PDF."
+      content="Kosto es la calculadora 100% offline de costos de materia prima, escandallo de recetas, ficha técnica, producción máxima según stock y margen de ganancia en PDF para repostería, gastronomía, impresión 3D y talleres."
     />
+    <meta
+      name="keywords"
+      content="calculadora de costos, costos de recetas, escandallo, ficha técnica, repostería, pastelería, costo por porción, margen de ganancia, precio de venta, stock materia prima, impresión 3D, listas de precios PDF, Kosto, Tech Service Apps"
+    />
+    <meta name="author" content="Tech Service Apps" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://angel7castillo.github.io/kosto/" />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Kosto" />
+    <meta property="og:locale" content="es_LA" />
+    <meta property="og:site_name" content="Kosto — Tech Service Apps" />
     <meta property="og:url" content="https://angel7castillo.github.io/kosto/" />
-    <meta property="og:title" content="Kosto — Costos, Recetas, Stock y Ganancia en PDF" />
-    <meta property="og:description" content="Calculá costos de materia prima, cuántas unidades podés fabricar con tu stock y tu ganancia neta en PDF. 100% offline." />
+    <meta property="og:title" content="Kosto — Calculadora de Costos, Recetas, Escandallo y Stock en PDF" />
+    <meta
+      property="og:description"
+      content="Calcula el costo por porción, cuántas unidades puedes fabricar con tu stock actual, sobrantes exactos y tu margen de ganancia en PDF. 100% offline en Android y Windows PC."
+    />
     <meta property="og:image" content="https://angel7castillo.github.io/kosto/og-image.png" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="500" />
+    <meta property="og:image:alt" content="Kosto: Costos, Recetas y Stock — Tech Service Apps" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kosto — Costos de Recetas, Stock y Ganancia en PDF" />
+    <meta
+      name="twitter:description"
+      content="Calculadora offline de costos de materia prima, ficha técnica, producción máxima por stock y listas de precios en PDF."
+    />
+    <meta name="twitter:image" content="https://angel7castillo.github.io/kosto/og-image.png" />
+
     <meta name="theme-color" content="#15803D" />
     <link rel="icon" type="image/png" href="./icon.png" />
     <link rel="manifest" href="./site.webmanifest" />
+
+    <!-- Structured Data: SoftwareApplication -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Kosto: Costos, Recetas y Stock",
+        "alternateName": ["Kosto", "Kosto: Recipe Cost & Profit"],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Production Cost & Recipe Calculator",
+        "operatingSystem": "Android 8.0+, Windows",
+        "inLanguage": ["es", "en", "pt", "de", "fr", "hi"],
+        "url": "https://angel7castillo.github.io/kosto/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.techservice.kosto",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.techservice.kosto",
+        "image": "https://angel7castillo.github.io/kosto/og-image.png",
+        "screenshot": "https://angel7castillo.github.io/kosto/og-image.png",
+        "softwareVersion": "1.2.1",
+        "description": "Calculadora 100% offline de costos de materia prima, escandallo de recetas, ficha técnica, conversión automática de unidades, producción máxima según stock disponible, precio de venta por margen y exportación PDF.",
+        "featureList": [
+          "Conversión automática de unidades (kg, g, L, ml, m, cm, unidades)",
+          "Cálculo de producción máxima según stock disponible e ingrediente limitante",
+          "Cálculo exacto de sobrantes, costo por porción, precio de venta y ganancia neta",
+          "Exportación de ficha técnica y lista de precios en PDF (A4, Carta, Oficio, 58mm/80mm)",
+          "Respaldos locales .kosto gratuitos en 1 toque",
+          "Puente offline Android a Windows PC en Kosto Pro (Plan Mensual o Pago Único)"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "description": "Gratis con 5 recetas rápidas sin video (+ cortesía en #6). Opción Kosto Pro mediante Plan Mensual o Pago Único."
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tech Service Apps",
+          "url": "https://angel7castillo.github.io/"
+        }
+      }
+    </script>
+
+    <!-- Structured Data: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo calcular el costo por porción y precio de venta de una receta en Kosto?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cargas tus insumos con el precio y cantidad que compraste (kg, g, L, ml, m, cm o unidades), armas la receta o ficha técnica indicando cuánto lleva cada producto y eliges tu margen de ganancia. Kosto convierte las unidades automáticamente y te muestra el costo unitario, precio de venta sugerido y ganancia neta."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo sabe Kosto cuántas unidades puedo fabricar con mi stock actual?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Al ingresar tu stock disponible de cada materia prima, Kosto detecta automáticamente el ingrediente limitante (el que se acaba primero), calcula la cantidad máxima de unidades que puedes producir y te muestra los sobrantes exactos de cada insumo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Kosto funciona sin internet y sin crear cuenta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Kosto es 100% offline: no requiere registro, contraseñas ni nube. Tus recetas e insumos se guardan en tu dispositivo y puedes exportar respaldos locales .kosto gratis en cualquier momento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Kosto es gratis o requiere suscripción? ¿Tiene Pago Único?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes usar Kosto gratis con 4 recetas de ejemplo, 5 recetas propias y PDFs al instante sin video (con cortesía en la #6) y respaldos locales gratis siempre. Desde la #7 puedes continuar viendo un video corto o elegir Kosto Pro en modalidad Plan Mensual o Pago Único (sin anuncios, ilimitado, ajuste por inflación y uso en Windows PC)."
+            }
+          }
+        ]
+      }
+    </script>
+
     <style>
-      :root { --bg: #f3f7f4; --card: #ffffff; --primary: #15803d; --mint: #dcfce7; --text: #111827; --muted: #4b5563; --border: #d1e7d8; }
+      :root {
+        --bg: #f3f7f4;
+        --card: #ffffff;
+        --primary: #15803d;
+        --primary-dark: #166534;
+        --mint: #dcfce7;
+        --text: #111827;
+        --muted: #374151;
+        --border: #d1e7d8;
+      }
       * { box-sizing: border-box; }
-      body { margin: 0; font-family: Inter, system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-      .wrap { max-width: 920px; margin: 0 auto; padding: 40px 20px 72px; }
-      .hero { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 36px; text-align: center; }
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      .wrap { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 36px 28px;
+        text-align: center;
+      }
       .hero img.icon { width: 84px; height: 84px; border-radius: 20px; margin-bottom: 12px; }
-      .badge { display: inline-block; background: var(--mint); color: var(--primary); font-weight: 700; font-size: 0.8rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
-      h1 { margin: 0 0 12px; font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--text); }
-      .subtitle { color: var(--muted); max-width: 640px; margin: 0 auto 24px; font-size: 1.05rem; }
+      .badge {
+        display: inline-block;
+        background: var(--mint);
+        color: var(--primary-dark);
+        font-weight: 700;
+        font-size: 0.82rem;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+      h1 { margin: 0 0 12px; font-size: clamp(1.75rem, 4vw, 2.45rem); line-height: 1.2; color: var(--text); }
+      .subtitle { color: var(--muted); max-width: 680px; margin: 0 auto 24px; font-size: 1.04rem; }
       .cta { display: inline-flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-      .btn { display: inline-block; padding: 12px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; }
+      .btn {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 10px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: background 0.15s ease;
+      }
       .btn-primary { background: var(--primary); color: #ffffff; }
-      .btn-secondary { background: var(--mint); color: var(--primary); border: 1px solid var(--border); }
-      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 28px; }
+      .btn-primary:hover { background: var(--primary-dark); }
+      .btn-secondary { background: var(--mint); color: var(--primary-dark); border: 1px solid var(--border); }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; }
       .feat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
-      .feat h2 { margin: 0 0 8px; font-size: 1.05rem; color: var(--primary); }
+      .feat h2 { margin: 0 0 8px; font-size: 1.05rem; color: var(--primary-dark); }
       .feat p { margin: 0; color: var(--muted); font-size: 0.94rem; }
-      footer { text-align: center; margin-top: 32px; color: var(--muted); font-size: 0.86rem; }
-      footer a { color: var(--primary); }
+      .section-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        margin-top: 24px;
+      }
+      .section-card h2 { margin: 0 0 12px; font-size: 1.25rem; color: var(--primary-dark); }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+      .chip {
+        background: var(--bg);
+        border: 1px solid var(--border);
+        color: var(--text);
+        font-size: 0.88rem;
+        font-weight: 600;
+        padding: 5px 12px;
+        border-radius: 999px;
+      }
+      details {
+        border-top: 1px solid var(--border);
+        padding: 12px 0;
+      }
+      details:first-of-type { border-top: none; padding-top: 4px; }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+        color: var(--text);
+        list-style: none;
+      }
+      summary::-webkit-details-marker { display: none; }
+      summary::before { content: "+ "; color: var(--primary); font-weight: 800; }
+      details[open] summary::before { content: "− "; }
+      details p { margin: 8px 0 0; color: var(--muted); font-size: 0.95rem; }
+      footer { text-align: center; margin-top: 32px; color: var(--muted); font-size: 0.88rem; }
+      footer a { color: var(--primary-dark); font-weight: 600; }
     </style>
   </head>
   <body>
-    <div class="wrap">
-      <section class="hero">
-        <img class="icon" src="./icon.png" alt="Logo Kosto" />
-        <div><span class="badge">Tech Service Apps · 100% Offline</span></div>
-        <h1>Kosto: Costos, Recetas y Stock</h1>
-        <p class="subtitle">Calculá el costo exacto de cada unidad, cuántas podés fabricar con tu stock actual, sobrantes y tu ganancia neta en PDF. Disponible en Android y Windows PC.</p>
+    <main class="wrap">
+      <header class="hero">
+        <img class="icon" src="./icon.png" alt="Ícono de Kosto: calculadora de costos, recetas y stock" width="84" height="84" />
+        <div><span class="badge">Tech Service Apps · 100% Offline · Android &amp; Windows PC</span></div>
+        <h1>Kosto: Calculadora de Costos, Recetas y Stock</h1>
+        <p class="subtitle">
+          Calcula el <strong>costo exacto por unidad o porción</strong>, arma tu <strong>escandallo y ficha técnica</strong>,
+          descubre cuántas unidades puedes fabricar con tu stock actual y exporta tus <strong>listas de precios y ganancias en PDF</strong>.
+        </p>
         <div class="cta">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.techservice.kosto" target="_blank" rel="noopener">Google Play Store</a>
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.techservice.kosto" target="_blank" rel="noopener">
+            Descargar en Google Play
+          </a>
           <a class="btn btn-secondary" href="./privacy.html">Política de Privacidad</a>
+        </div>
+      </header>
+
+      <section class="grid" aria-label="Funciones principales de Kosto">
+        <article class="feat">
+          <h2>Conversión automática de unidades</h2>
+          <p>Carga tus compras de materia prima en kg, g, L, ml, m, cm o unidades y obtén el costo unitario real al instante sin planillas manuales.</p>
+        </article>
+        <article class="feat">
+          <h2>¿Cuántos puedes fabricar?</h2>
+          <p>Detecta automáticamente el ingrediente limitante de tu stock disponible y calcula los sobrantes exactos de cada insumo tras el lote.</p>
+        </article>
+        <article class="feat">
+          <h2>Margen de ganancia y PDF profesional</h2>
+          <p>Exporta fichas técnicas internas o listas de precios limpias para WhatsApp en A4, Carta, Oficio y ticket térmico (58mm / 80mm).</p>
+        </article>
+      </section>
+
+      <section class="section-card" aria-label="Rubros compatibles">
+        <h2>Ideal para emprendedores, cocina y talleres</h2>
+        <p style="margin: 0; color: var(--muted); font-size: 0.96rem;">
+          Diseñada para controlar costos de producción, escandallos, precios de venta y stock real sin depender de internet:
+        </p>
+        <div class="chips">
+          <span class="chip">Repostería y Pastelería</span>
+          <span class="chip">Gastronomía y Catering</span>
+          <span class="chip">Impresión 3D</span>
+          <span class="chip">Cosmética y Jabones</span>
+          <span class="chip">Carpintería y Costura</span>
+          <span class="chip">Artesanías y Talleres</span>
         </div>
       </section>
 
-      <section class="grid">
-        <article class="feat">
-          <h2>Conversión automática</h2>
-          <p>Cargá tus compras en kg, g, L, ml, m, cm o unidades y Kosto calcula el costo unitario real al instante.</p>
-        </article>
-        <article class="feat">
-          <h2>¿Cuántos podés fabricar?</h2>
-          <p>Detecta automáticamente el ingrediente limitante de tu stock y te muestra los sobrantes exactos.</p>
-        </article>
-        <article class="feat">
-          <h2>PDF profesional y Pago Único</h2>
-          <p>Exportá fichas internas o listas de precios para clientes. Disponible Gratis o Kosto Pro (Plan Mensual o Pago Único).</p>
-        </article>
+      <section class="section-card" aria-label="Preguntas frecuentes">
+        <h2>Preguntas frecuentes</h2>
+        <details open>
+          <summary>¿Cómo calcular el costo por porción y precio de venta de una receta?</summary>
+          <p>
+            Ingresas tus insumos con la cantidad y costo de compra (por kilo, litro, metro o unidad), armas tu receta o ficha técnica y defines tu margen de ganancia. Kosto convierte las unidades automáticamente y calcula el costo unitario, precio de venta sugerido y ganancia neta.
+          </p>
+        </details>
+        <details>
+          <summary>¿Cómo sé cuántas unidades puedo fabricar con mi stock actual?</summary>
+          <p>
+            Al cargar tu stock disponible, Kosto identifica qué insumo se acaba primero (ingrediente limitante), calcula la producción máxima posible y te detalla exactamente cuánto sobra de cada materia prima.
+          </p>
+        </details>
+        <details>
+          <summary>¿Funciona sin internet y sin crear cuenta?</summary>
+          <p>
+            Sí. Kosto es 100% offline, no pide registro ni nube y tus datos quedan en tu dispositivo. Además, incluye respaldos locales <code>.kosto</code> gratis en 1 toque.
+          </p>
+        </details>
+        <details>
+          <summary>¿Es gratis o tiene Pago Único?</summary>
+          <p>
+            Incluye 4 recetas de muestra y 5 recetas propias con exportación PDF al instante sin video (con aviso de cortesía en la #6). Desde la #7 puedes seguir viendo un video corto o pasar a <strong>Kosto Pro</strong> con <strong>Plan Mensual</strong> o <strong>Pago Único</strong> (ilimitado, 100% sin anuncios, ajuste masivo por inflación y uso en Windows PC).
+          </p>
+        </details>
       </section>
 
       <footer>
         © 2026 Tech Service Apps · <a href="./privacy.html">Política de Privacidad</a> · <a href="https://angel7castillo.github.io/">Más apps</a>
       </footer>
-    </div>
+    </main>
   </body>
 </html>
